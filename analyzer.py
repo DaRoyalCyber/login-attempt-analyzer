@@ -225,3 +225,4 @@ while True:
         last_position = len(logs)
 
     time.sleep(2)
+    print("\nMonitoring login log for new entries...")

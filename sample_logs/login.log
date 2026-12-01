@@ -11,3 +11,5 @@
 2026-12-01 23:40 FAILED LOGIN username=test3 ip=10.10.10.5
 2026-12-01 23:50 FAILED LOGIN username=hacker2 ip=192.168.1.50
 2026-12-01 23:55 FAILED LOGIN username=hacker ip=10.10.10.5
+2026-12-01 23:15 FAILED LOGIN username=hacker ip=10.10.10.5
+2026-12-02 23:30 FAILED LOGIN username=admin ip=10.10.10.99
