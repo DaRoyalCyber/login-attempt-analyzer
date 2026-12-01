@@ -1,0 +1,39 @@
+Report Generated: 2026-12-01 21:45:20.354939
+
+IP Attempt Summary:
+10.10.10.5: 6 failed attempts
+WARNING: Suspicious IP detected: 10.10.10.5
+192.168.1.50: 4 failed attempts
+WARNING: Suspicious IP detected: 192.168.1.50
+
+Security Level:
+10.10.10.5: HIGH
+192.168.1.50: MEDIUM
+
+Risk Score:
+10.10.10.5: 70/100
+192.168.1.50: 40/100
+
+Username Analysis:
+admin: 2 failed attempts
+root: 2 failed attempts
+test: 2 failed attempts
+hacker: 1 failed attempts
+test2: 1 failed attempts
+test3: 1 failed attempts
+hacker2: 1 failed attempts
+
+Username Risk:
+admin: LOW
+root: LOW
+test: LOW
+hacker: LOW
+test2: LOW
+test3: LOW
+hacker2: LOW
+
+NEW FAILED LOGIN: 2026-12-01 23:55 FAILED LOGIN username=hacker ip=10.10.10.5
+IP Security Level: 10.10.10.5 -> HIGH
+IP Risk Score: 10.10.10.5 -> 80/100
+Username Count: hacker -> 2
+Username Risk: hacker -> LOW
